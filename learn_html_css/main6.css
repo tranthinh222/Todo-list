@@ -1,0 +1,14 @@
+/* global variable */
+:root{
+    --text-color: red;
+
+}
+h1{
+    color: var(--text-color);
+}
+
+h2{
+    /* local variable */
+    --my-color--: green;
+    color: var(--my-color--);
+}

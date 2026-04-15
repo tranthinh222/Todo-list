@@ -1,0 +1,11 @@
+#first-heading{
+    color: red;
+}
+
+/* khi selector đến đối tượng id dùng dấu # */
+
+/* khi selector đến đối tượng class dùng dấu chấm */
+.second-heading{
+    color: blue;
+    font-size: 20px;
+}
